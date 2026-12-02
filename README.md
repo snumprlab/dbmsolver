@@ -102,6 +102,10 @@ The evaluation can automatically proceed by specifying the same dataset and samp
 bash scripts/evaluate.sh $DATASET_NAME $NFE $SAMPLER ($AUX)
 ```
 
+## Acknowledgement
+
+This work was partly supported by the InnoCORE program (26-InnoCORE-01).
+
 ## Citation
 If you find our work useful for your research, please consider citing our paper:
 
