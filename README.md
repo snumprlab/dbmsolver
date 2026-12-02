@@ -104,7 +104,7 @@ bash scripts/evaluate.sh $DATASET_NAME $NFE $SAMPLER ($AUX)
 
 ## Acknowledgement
 
-This work was partly supported by the InnoCORE program (26-InnoCORE-01).
+This work was supported by the InnoCORE program of the Ministry of Science and ICT ( 26-InnoCORE-01 )
 
 ## Citation
 If you find our work useful for your research, please consider citing our paper:
